@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcf7ea">
+<title>Salmo do dia</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#183f3d;background:linear-gradient(#fcf8ef,#f9e5c5);font:16px system-ui,sans-serif}
+main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 4vw max(24px,17svh);text-align:center;position:relative;isolation:isolate}
+header{font-size:12px;font-weight:650;letter-spacing:.19em;text-transform:uppercase}
+h1{font:normal clamp(56px,12vw,88px)/1.1 Georgia,serif;letter-spacing:-.05em;margin:clamp(28px,6svh,60px) 0 8px}
+time{color:#565e50;font-size:15px}
+button{background:#183f3d;color:#fffaf0;border:0;border-radius:32px;min-height:50px;padding:12px 26px;margin-bottom:8px;font:600 16px system-ui;cursor:pointer}
+button:focus-visible{outline:3px solid #ac642e;outline-offset:3px}
+button:active{background:#245552}
+iframe{display:block;width:min(100%,720px);aspect-ratio:16/9;min-height:200px;border:0;border-radius:16px;background:#172927;margin:32px 0 22px;box-shadow:0 14px 34px #45250826}
+a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:inherit;font-size:14px;text-underline-offset:4px}
+.paisagem{position:absolute;bottom:0;width:100%;height:24svh;z-index:-1;pointer-events:none}
+@media(orientation:landscape) and (max-height:520px){
+ main:has(button:not([hidden])) iframe{width:min(100%,calc((100svh - 70px)*16/9));margin-bottom:10px}
+ main{padding:0}iframe{margin:0;width:min(100%,177.78svh);border-radius:0}header,h1,time,.paisagem{display:none}a{position:absolute;top:100%}
+}
+</style>
+<script defer src="salmos.js"></script>
+<script defer src="dia.js"></script>
+<script defer src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+<main>
+<header>Salmo do dia</header>
+<h1></h1>
+<time></time>
+<iframe title="Salmo do dia" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<button type="button" hidden><span aria-hidden="true">▶︎</span> Ouvir o Salmo</button>
+<a target="_blank" rel="noopener">Abrir no YouTube <span aria-hidden="true">↗</span></a>
+<svg class="paisagem" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#e9bb89" d="M0 38Q94 77 140 70T350 110T580 85T800 20V200H0Z"/>
+<path fill="#a4af96" d="M0 65C120 55 187 150 360 124S625 34 800 77V200H0Z"/>
+<path fill="#58817a" d="M0 88C160 92 240 183 430 144S660 124 800 60V200H0Z"/>
+<path fill="#245552" d="M0 125Q104 127 226 168C387 219 620 148 800 108V200H0Z"/>
+</svg>
+</main>
+</body>
+</html>
