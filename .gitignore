@@ -1,0 +1,9 @@
+.tools/
+medias/
+privado/
+__pycache__/
+.wrangler/
+.env*
+*.mp3
+*.flac
+*.wav
